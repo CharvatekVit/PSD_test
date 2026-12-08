@@ -1,0 +1,21 @@
+{
+  "id": "/PSD_test/",
+  "name": "PSD Test – Elektroinstalace",
+  "short_name": "PSD Test",
+  "description": "Rychlá aplikace pro učení a zkoušení k předmětu PSD (elektroinstalace, KNX, TN sítě, LPS, vypínače).",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0d1117",
+  "theme_color": "#0d1117",
+  "lang": "cs",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,2776 @@
+{
+  "meta": {
+    "source": "data.txt",
+    "total": 178,
+    "activeCount": 176,
+    "archivedCount": 2,
+    "fixedCount": 11,
+    "categories": [
+      "KNX & Chytré instalace",
+      "Ochrany, sítě TN & jištění",
+      "Bleskosvody & přepětí",
+      "Osvětlení & výpočty",
+      "Vypínače & domovní rozvody",
+      "EPS, EZS & slaboproud",
+      "Dokumentace, legislativa & CAD"
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "originalNumber": 1,
+      "question": "Aditivní zákon v osvětlovací technice.....?",
+      "options": [
+        "Popisuje chování světla při působení více světelných zdrojů.",
+        "Intenzity osvětlení na zkoumané ploše se odečítají",
+        "Popisuje chování světla při průchodu fresnelovou čočkou."
+      ],
+      "correctIndex": 0,
+      "category": "Osvětlení & výpočty",
+      "note": "Vzorec: E = Σ Eᵢ (intenzity osvětlení od jednotlivých zdrojů se sčítají).",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q2",
+      "originalNumber": 2,
+      "question": "Adresovatelná požární čidla a „chytrá ústředna“?",
+      "options": [
+        "Dokáže určit pouze okruhy, kde došlo k poplachu.",
+        "Pracuje stejně jako neadresovatelná. Adresovatelné je pouze proto, že pracuje s chytrou ústřednou.",
+        "Dokáže určit přesné místo poplachu."
+      ],
+      "correctIndex": 2,
+      "category": "EPS, EZS & slaboproud",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q3",
+      "originalNumber": 3,
+      "question": "Adresovatelná požární čidla komunikují s ústřednou?",
+      "options": [
+        "v určitých časových intervalech si posílají informace",
+        "pouze v případě poplachu",
+        "pouze když dojde k poplachu. Posílají si informace do doby, než poplach ustane."
+      ],
+      "correctIndex": 0,
+      "category": "EPS, EZS & slaboproud",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q4",
+      "originalNumber": 4,
+      "question": "Centralizovaný systém je?",
+      "options": [
+        "Každý účastník (senzor, aktor, spotřebič) má vlastní spojení s centrální jednotkou. Účastníci mohou vzájemně komunikovat nezávisle na této centrále.",
+        "Každý účastník (senzor, aktor, spotřebič) má vlastní \"inteligenci\". Neexistuje žádné centrální řízení.",
+        "Každý účastník (senzor, aktor, spotřebič) má vlastní spojení s centrální jednotkou, Účastníci mohou vzájemně komunikovat jen prostřednictvím této centrály."
+      ],
+      "correctIndex": 2,
+      "category": "KNX & Chytré instalace",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q5",
+      "originalNumber": 5,
+      "question": "Co je to kalkulace?",
+      "options": [
+        "Spekulativní chování.",
+        "Stanovení skutečného nebo očekávaného výsledku obchodního podnikání.",
+        "Odhad výsledku obchodního podnikání.",
+        "Stanovení variabilních, fixních a celkových nákladů."
+      ],
+      "correctIndex": 1,
+      "category": "Dokumentace, legislativa & CAD",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q6",
+      "originalNumber": 6,
+      "question": "Co musí elektroinstalace splňovat pro schválení a zřízení el. přípojky?",
+      "options": [
+        "Musí splňovat všechny bezpečnostní normy, nesmí nic a nikoho ohrožovat",
+        "Nemusí splňovat všechny normy a může někoho ohrozit",
+        "Nesmí splňovat žádné normy!"
+      ],
+      "correctIndex": 0,
+      "category": "Dokumentace, legislativa & CAD",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q7",
+      "originalNumber": 7,
+      "question": "Co to znamená zkratka BACnet?",
+      "options": [
+        "Building Automation and Control Networks",
+        "Building And Control Networks"
+      ],
+      "correctIndex": 0,
+      "category": "KNX & Chytré instalace",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q8",
+      "originalNumber": 8,
+      "question": "Co vyjadřuje součinitel soudobost (náročnost)?",
+      "options": [
+        "Účinnost přenosu elektrické energie v objektu.",
+        "Hodinové maximum odběru elektrické energie v období celého roku",
+        "Určitou pravděpodobnost současného chodu spotřebičů v objektu.",
+        "Poměr instalovaných výkonů spotřebičů, které jsou současně v chodu k instalovanému výkonu všech spotřebičů",
+        "Poměr skutečného výkonu spotřebičů, které jsou současně v chodu k jejich instalovanému výkonu."
+      ],
+      "correctIndex": 3,
+      "category": "Osvětlení & výpočty",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q9",
+      "originalNumber": 9,
+      "question": "Co znamená zkratka KTPO?",
+      "options": [
+        "Klíčové trezory požární ochrany",
+        "Klíčové tenzory pánevní ochrany"
+      ],
+      "correctIndex": 0,
+      "category": "EPS, EZS & slaboproud",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q10",
+      "originalNumber": 10,
+      "question": "Činnost elektrických ochran musí odpovídat následujícím požadavkům?",
+      "options": [
+        "Vysoká spolehlivost, rychlost působení, výběrová schopnost, citlivost a přesnost, nízká cena.",
+        "Vysoká spolehlivost, malá citlivost, rychlost působení.",
+        "Vysoká spolehlivost, rychlost působení, výběrová schopnost, citlivost a přesnost."
+      ],
+      "correctIndex": 2,
+      "category": "Ochrany, sítě TN & jištění",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q11",
+      "originalNumber": 11,
+      "question": "Číslice v označení vnějšího vlivu znamená...?",
+      "options": [
+        "Všeobecnou kategorii vnějšího vlivu.",
+        "Povahu vnějšího vlivu",
+        "Třídu vnějšího vlivu."
+      ],
+      "correctIndex": 2,
+      "category": "Dokumentace, legislativa & CAD",
+      "note": "Př.: AA1 → 1. písmeno = kategorie vnějšího vlivu, 2. písmeno = povaha vlivu, číslice = třída vnějšího vlivu.",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q12",
+      "originalNumber": 12,
+      "question": "Datová sběrnice může být spojena do uzavřeného kruhu?",
+      "options": [
+        "Pravda",
+        "Nepravda"
+      ],
+      "correctIndex": 1,
+      "category": "KNX & Chytré instalace",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q13",
+      "originalNumber": 13,
+      "question": "Datová sběrnice v systémech KNX?",
+      "options": [
+        "Přenáší datové telegramy a napájí jednotlivé účastníky střídavým napětím",
+        "Přenáší datové telegramy a napájí akční prvky stejnosměrným napětím",
+        "Přenáší datové telegramy",
+        "Přenáší datové telegramy a napájí jednotlivé účastníky stejnosměrným napětím"
+      ],
+      "correctIndex": 3,
+      "category": "KNX & Chytré instalace",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q14",
+      "originalNumber": 14,
+      "question": "Datovou sběrnici lze větvit a rozbočovat?",
+      "options": [
+        "Pravda",
+        "Nepravda"
+      ],
+      "correctIndex": 0,
+      "category": "KNX & Chytré instalace",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q15",
+      "originalNumber": 15,
+      "question": "Decentralizovaný systém v inteligentní elektroinstalaci je?",
+      "options": [
+        "Každý účastník (senzor, aktor, spotřebič) má vlastní spojení s centrální jednotkou. Účastníci mohou vzájemně komunikovat jen prostřednictvím této centrály.",
+        "Centrální jednotku systému je možno umístit ve kterémkoliv místě instalace (v topologii systému).",
+        "Každý účastník (senzor, aktor, spotřebič) má vlastní \"inteligenci\" Neexistuje žádné centrální řízení"
+      ],
+      "correctIndex": 2,
+      "category": "KNX & Chytré instalace",
+      "note": "Centralizovaný systém má centrální řídicí jednotku, decentralizovaný ji nemá – inteligenci nesou jednotlivé prvky.",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q16",
+      "originalNumber": 16,
+      "question": "Dimenzování vodičů se provádí tak, aby průřez splňoval tyto základní kritéria?",
+      "options": [
+        "Hospodárný průřez vodiče, dovolený úbytek napětí, dovolenou provozní teplotu, správnou funkci ochrany, mechanickou pevnost, dynamickou a tepelnou odolnost vůči zkratovým proudům.",
+        "Dynamickou a tepelnou odolnost vůči zkratovým proudům, dovolený úbytek napětí, dovolenou provozní teplotu, správnou funkci ochrany, mechanickou pevnost.",
+        "Hospodárný průřez vodiče, dovolený úbytek napětí, dovolenou provozní teplotu, mechanickou pevnost, dynamickou a tepelnou odolnost vůči zkratovým proudům.",
+        "Hospodárný průřez vodiče, dovolený úbytek napětí, dovolenou provozní teplotu, odpovídající barvu izolace, správnou funkci ochrany, mechanickou pevnost, dynamickou a tepelnou odolnost vůči zkratovým proudům."
+      ],
+      "correctIndex": 0,
+      "category": "Ochrany, sítě TN & jištění",
+      "note": "Opraveno oproti původnímu testu: správná je 1. možnost, protože jako jediná obsahuje všech 6 základních kritérií dimenzování včetně „správné funkce ochrany“ (bez nesmyslné „barvy izolace“).",
+      "fixed": true,
+      "archived": false
+    },
+    {
+      "id": "q17",
+      "originalNumber": 17,
+      "question": "Dokumentace pro stavební povolení?",
+      "options": [
+        "Nejsou stanoveny minimální požadavky",
+        "Je stanoven minimální obsah dokumentace vyhláškou",
+        "Co bude obsahovat dokumentace, rozhodne investor"
+      ],
+      "correctIndex": 1,
+      "category": "Dokumentace, legislativa & CAD",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q18",
+      "originalNumber": 18,
+      "question": "Doporučené minimální rozmístění čidel EPS?",
+      "options": [
+        "pokoje, ložnice, chodba",
+        "ložnice, dětský pokoj",
+        "technické místnost, ložnice, chodba, obývací pokoj"
+      ],
+      "correctIndex": 1,
+      "category": "EPS, EZS & slaboproud",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q19",
+      "originalNumber": 19,
+      "question": "Druhé písmeno v označení vnějšího vlivu značí?",
+      "options": [
+        "Všeobecnou kategorii vnějšího vlivu.",
+        "Povahu vnějšího vlivu.",
+        "Třídu vnějšího vlivu."
+      ],
+      "correctIndex": 1,
+      "category": "Dokumentace, legislativa & CAD",
+      "note": "Př.: AA1 → 1. písmeno = kategorie vnějšího vlivu, 2. písmeno = povaha vlivu, číslice = třída vnějšího vlivu.",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q20",
+      "originalNumber": 20,
+      "question": "Ekvipotenciální přípojnice je součást?",
+      "options": [
+        "Hlavní rozváděčová přípojnice pro připojení fázového vodiče",
+        "Systému ochrany proti přepětí",
+        "Systémové elektroinstalace pro připojení potenciálu"
+      ],
+      "correctIndex": 2,
+      "category": "Ochrany, sítě TN & jištění",
+      "note": "",
+      "fixed": false,
+      "archived": false,
+      "warning": "Pozor: sporný klíč (u č. 20 je HOP technicky součást ochrany před přepětím / pospojování; u č. 36 záleží na uvažovaném modelu zdroje)."
+    },
+    {
+      "id": "q21",
+      "originalNumber": 21,
+      "question": "EPS musí být členěna do tolika sekcí, kolik je požárních úseků pro odvětrání?",
+      "options": [
+        "Ano",
+        "Ne"
+      ],
+      "correctIndex": 1,
+      "category": "EPS, EZS & slaboproud",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q22",
+      "originalNumber": 22,
+      "question": "Existují dva základní typy sběrnicových systémů?",
+      "options": [
+        "Centralizované a decentralizované systémy",
+        "Otevřené a uzavřené systémy",
+        "Klasické a inteligentní systémy"
+      ],
+      "correctIndex": 0,
+      "category": "KNX & Chytré instalace",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q23",
+      "originalNumber": 23,
+      "question": "Funkce, která provede sesouhlasení obsahu výkresu se seznamem spotřebičů se nazývá?",
+      "options": [
+        "inventarizace spotřebičů",
+        "Změna zařízení",
+        "Aktualizace seznamu spotřebičů",
+        "Specifikace"
+      ],
+      "correctIndex": 0,
+      "category": "Dokumentace, legislativa & CAD",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q24",
+      "originalNumber": 24,
+      "question": "Funkce, která zabraňuje v sběrnicových systémech informačnímu chaosu a určuje, který telegram kterému prvku patří se nazývá?",
+      "options": [
+        "Adresace",
+        "Identifikace",
+        "separace"
+      ],
+      "correctIndex": 0,
+      "category": "KNX & Chytré instalace",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q25",
+      "originalNumber": 25,
+      "question": "Grafický modul systému ElProCAD pro projektování svorkových schémat rozváděčů měření a regulace — řídicích systémů?",
+      "options": [
+        "ETM",
+        "ELN",
+        "ELIK",
+        "ELM",
+        "ELO",
+        "ELS"
+      ],
+      "correctIndex": 3,
+      "category": "Dokumentace, legislativa & CAD",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q26",
+      "originalNumber": 26,
+      "question": "Grafický modul systému ElProCAD, který řeší návrh dispozičního schématu silnoproudu se nazývá?",
+      "options": [
+        "ELJE",
+        "ELJ",
+        "ELN",
+        "ETS",
+        "ELM",
+        "ELO"
+      ],
+      "correctIndex": 1,
+      "category": "Dokumentace, legislativa & CAD",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q27",
+      "originalNumber": 27,
+      "question": "Hybridní systémy jsou?",
+      "options": [
+        "kombinace centralizovaných a decentralizovaných systémů",
+        "kombinace klasické a inteligentní elektroinstalace",
+        "kombinace světelných a zásuvkových obvodů"
+      ],
+      "correctIndex": 1,
+      "category": "KNX & Chytré instalace",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q28",
+      "originalNumber": 28,
+      "question": "Informace je na napájecí napětí namodulována, přičemž impulz je interpretován jako logická?",
+      "options": [
+        "logická 1",
+        "logická 0"
+      ],
+      "correctIndex": 1,
+      "category": "KNX & Chytré instalace",
+      "note": "Opraveno oproti původnímu testu: v systému KNX TP1 představuje impulz (pokles napětí) logickou 0, zatímco klidový stav odpovídá logické 1.",
+      "fixed": true,
+      "archived": false
+    },
+    {
+      "id": "q29",
+      "originalNumber": 29,
+      "question": "Informace si prvky v inteligentní elektroinstalaci předávají(posílají) po?",
+      "options": [
+        "kabelovém vedení",
+        "kroucené dvojlince",
+        "datovém vedení",
+        "datové sběrnici"
+      ],
+      "correctIndex": 3,
+      "category": "KNX & Chytré instalace",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q30",
+      "originalNumber": 30,
+      "question": "Intenzitu osvětlení v rodinném domě určuje?",
+      "options": [
+        "pouze majitel",
+        "Normy",
+        "majitel, ale musí být dodržena minimální hodnota osvětlení"
+      ],
+      "correctIndex": 1,
+      "category": "Osvětlení & výpočty",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q31",
+      "originalNumber": 31,
+      "question": "Jak chrání zařízení nadproudové relé?",
+      "options": [
+        "Chrání před nadproudy a velkými zkratovými proudy (až 20 In).",
+        "Dává povel k vypnutí. Vypínací schopnost zkratových proudů je malá.",
+        "Obdobná konstrukce jako u jističe, ale je nutno předřadit relé pojistky."
+      ],
+      "correctIndex": 1,
+      "category": "Ochrany, sítě TN & jištění",
+      "note": "Nadproudové relé vypíná nepřímo prostřednictvím stykače; před něj je nutné předřadit pojistku.",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q32",
+      "originalNumber": 32,
+      "question": "Jak je definována efektivní hodnota proudu?",
+      "options": [
+        "Je to hodnota střídavého proudu, která odpovídá prošlému náboji daným místem za dobu půlperiody střídavého sinusového proudu.",
+        "Je to hodnota střídavého proudu, která způsobí stejné oteplení na daném rezistoru R jako stejnosměrný proud o stejné velikosti.",
+        "Je to hodnota střídavého proudu odpovídající prošlému náboji za dobu jedné periody.",
+        "Je to hodnota střídavého proudu, jenž odpovídá elektrickému náboji protečeným daným místem obvodu za jednu periodu."
+      ],
+      "correctIndex": 1,
+      "category": "Osvětlení & výpočty",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q33",
+      "originalNumber": 33,
+      "question": "Jak se jmenuje nejrozšířenější standard inteligentní elektroinstalace v Evropě?",
+      "options": [
+        "Egon",
+        "Inels",
+        "EIB",
+        "KNX"
+      ],
+      "correctIndex": 3,
+      "category": "KNX & Chytré instalace",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q34",
+      "originalNumber": 34,
+      "question": "Jak se nazývá dokument kde jsou popsány hlavní technické informace, postup provádění prací atd?",
+      "options": [
+        "Hlavní zpráva",
+        "Technická práva",
+        "Technická zpráva",
+        "Technická hlavní zpráva"
+      ],
+      "correctIndex": 2,
+      "category": "Dokumentace, legislativa & CAD",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q35",
+      "originalNumber": 35,
+      "question": "Jak se nazývá skupina zařízení, které systému inteligentní elektroinstalaci poskytují informace (povely)?",
+      "options": [
+        "tlačítka",
+        "snímače",
+        "aktory",
+        "senzory"
+      ],
+      "correctIndex": 3,
+      "category": "KNX & Chytré instalace",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q36",
+      "originalNumber": 36,
+      "question": "Jak souvisí světelný tok světelného zdroje s napětím?",
+      "options": [
+        "S druhou mocninou",
+        "S druhou odmocninou",
+        "s odmocninou ze dvou",
+        "přímo úměrné"
+      ],
+      "correctIndex": 3,
+      "category": "Osvětlení & výpočty",
+      "note": "",
+      "fixed": false,
+      "archived": false,
+      "warning": "Pozor: sporný klíč (u č. 20 je HOP technicky součást ochrany před přepětím / pospojování; u č. 36 záleží na uvažovaném modelu zdroje)."
+    },
+    {
+      "id": "q37",
+      "originalNumber": 37,
+      "question": "Jak vypočteme teplo ve vodiči způsobené průchodem proudu?",
+      "options": [
+        "R*I^2*t",
+        "m*c*dt",
+        "R*I*t",
+        "U*I*t^2",
+        "U*I^2*t"
+      ],
+      "correctIndex": 0,
+      "category": "Osvětlení & výpočty",
+      "note": "Joulovo teplo: W = U · I · t = R · I² · t.",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q38",
+      "originalNumber": 38,
+      "question": "Jak závisí síla mezi dvěma vodiči, jimiž prochází proud na jejich vzájemné vzdálenosti?",
+      "options": [
+        "Lineárně",
+        "S druhou mocninou vzájemné vzdálenosti",
+        "Nepřímo úměrně",
+        "Přímo úměrně"
+      ],
+      "correctIndex": 2,
+      "category": "Osvětlení & výpočty",
+      "note": "Ampérova síla mezi dvěma rovnoběžnými vodiči je nepřímo úměrná jejich vzájemné vzdálenosti (F ∝ I₁ · I₂ / d).",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q39",
+      "originalNumber": 39,
+      "question": "Jaká je minimální vzdálenost zásuvky s krytím IP 20 od sprchového koutu?",
+      "options": [
+        "120cm od zdroje vody",
+        "100cm od zdroje vody",
+        "60cm od hrany sprchy"
+      ],
+      "correctIndex": 2,
+      "category": "Vypínače & domovní rozvody",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q40",
+      "originalNumber": 40,
+      "question": "Jaká je minimální vzdálenost zásuvky s krytím IP 20 od umyvadla?",
+      "options": [
+        "50 cm",
+        "60 cm",
+        "120 cm"
+      ],
+      "correctIndex": 1,
+      "category": "Vypínače & domovní rozvody",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q41",
+      "originalNumber": 41,
+      "question": "Jaká je šířka svislé instalační zóny v domě?",
+      "options": [
+        "150 mm",
+        "200 mm",
+        "300 mm",
+        "450 mm"
+      ],
+      "correctIndex": 1,
+      "category": "Vypínače & domovní rozvody",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q42",
+      "originalNumber": 42,
+      "question": "Jaká je šířka vodorovné instalační zóny v domech?",
+      "options": [
+        "450 mm",
+        "150 mm",
+        "300 mm",
+        "200 mm"
+      ],
+      "correctIndex": 2,
+      "category": "Vypínače & domovní rozvody",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q43",
+      "originalNumber": 43,
+      "question": "Jaká je velikost oka mřížové soustavy pro třídu LPS IV?",
+      "options": [
+        "20x20 m",
+        "40x40 m",
+        "30x30 m",
+        "15x15 m"
+      ],
+      "correctIndex": 0,
+      "category": "Bleskosvody & přepětí",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q44",
+      "originalNumber": 44,
+      "question": "Jaká je závislost výkonnosti elektroinstalace na pořizovací ceně u inteligentních elektroinstalací?",
+      "options": [
+        "lineární",
+        "přibližně kvadratická",
+        "přibližně kubická"
+      ],
+      "correctIndex": 0,
+      "category": "KNX & Chytré instalace",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q45",
+      "originalNumber": 45,
+      "question": "Jaké DPH se používá při placení práce?",
+      "options": [
+        "15% u obytných domů/objektů k bydlení, 21% u komerčních objektů",
+        "21% u obytných domů/objektů k bydlení, 15% u komerčních objektů"
+      ],
+      "correctIndex": 0,
+      "category": "Dokumentace, legislativa & CAD",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q46",
+      "originalNumber": 46,
+      "question": "Jaká je referenční teplota pro výpočet zatěžovacího proudu pro kabely uložené ve vzduchu?",
+      "options": [
+        "30 °C",
+        "18 °C",
+        "26 °C",
+        "20 °C"
+      ],
+      "correctIndex": 0,
+      "category": "Ochrany, sítě TN & jištění",
+      "note": "Opraveno oproti původnímu testu: pro kabely uložené ve vzduchu je referenční teplota 30 °C (20 °C platí pro uložení v zemi).",
+      "fixed": true,
+      "archived": false
+    },
+    {
+      "id": "q47",
+      "originalNumber": 47,
+      "question": "Jaké jsou hlavní části bleskosvodu?",
+      "options": [
+        "Jímač, svod, ochranný úhelník, zemnič",
+        "Mřížová soustava, zkušební svorka, zemnič",
+        "Jímač, zkušební svorka, zemnič",
+        "Jímač, svod, zemnič"
+      ],
+      "correctIndex": 3,
+      "category": "Bleskosvody & přepětí",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q48",
+      "originalNumber": 48,
+      "question": "Jaké označení nese normativní standard v oblasti systémových elektroinstalací?",
+      "options": [
+        "NKX",
+        "ISO 9006",
+        "KNX"
+      ],
+      "correctIndex": 2,
+      "category": "KNX & Chytré instalace",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q50",
+      "originalNumber": 50,
+      "question": "Jaké spouště má jistič?",
+      "options": [
+        "Elektromagnetickou a tepelnou",
+        "tepelnou a nadproudovou",
+        "zkratovou a elektromagnetickou"
+      ],
+      "correctIndex": 0,
+      "category": "Ochrany, sítě TN & jištění",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q51",
+      "originalNumber": 51,
+      "question": "Jako hlavní vypínací prvek v rozvaděči musí být?",
+      "options": [
+        "Jistič",
+        "Vypínač",
+        "Vypínač nebo jistič"
+      ],
+      "correctIndex": 2,
+      "category": "Ochrany, sítě TN & jištění",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q52",
+      "originalNumber": 52,
+      "question": "Jakou úsporu lze očekávat při použití inteligentních systémů oproti klasické elektroinstalaci?",
+      "options": [
+        "15%",
+        "30%",
+        "25%",
+        "35%",
+        "20%"
+      ],
+      "correctIndex": 1,
+      "category": "KNX & Chytré instalace",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q53",
+      "originalNumber": 53,
+      "question": "Jaký je maximální počet oddílů v topologii systému KNX?",
+      "options": [
+        "15",
+        "13",
+        "12",
+        "16"
+      ],
+      "correctIndex": 0,
+      "category": "KNX & Chytré instalace",
+      "note": "Opraveno oproti původnímu testu: ověřeno ze zkoušky – v topologii KNX může být maximálně 15 oddílů (oblastí).",
+      "fixed": true,
+      "archived": false
+    },
+    {
+      "id": "q54",
+      "originalNumber": 54,
+      "question": "Jaký maximální výkon 3f asynchronního motoru můžeme přímo připojit na 3f zásuvku?",
+      "options": [
+        "4 kW",
+        "7,5 kW",
+        "3 kW",
+        "10 kW"
+      ],
+      "correctIndex": 2,
+      "category": "Vypínače & domovní rozvody",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q55",
+      "originalNumber": 55,
+      "question": "Jaký je poloměr valící se koule pro třídu LPS IV?",
+      "options": [
+        "30 m",
+        "60 m",
+        "45 m",
+        "70 m"
+      ],
+      "correctIndex": 1,
+      "category": "Bleskosvody & přepětí",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q56",
+      "originalNumber": 56,
+      "question": "Jakým napětím napájí sběrnice KNX jednotlivé účastníky?",
+      "options": [
+        "25V",
+        "12V",
+        "24V",
+        "18V",
+        "14V",
+        "21–29 V"
+      ],
+      "correctIndex": 5,
+      "category": "KNX & Chytré instalace",
+      "note": "Opraveno oproti původnímu testu: přidána možnost 21–29 V jako jediná správná (na zkoušce je správně rozsah 21–29 V DC, nikoli pouze 24 V).",
+      "fixed": true,
+      "archived": false
+    },
+    {
+      "id": "q57",
+      "originalNumber": 57,
+      "question": "Jakým typem charakteristiky jističe jistíme obvykle vedení?",
+      "options": [
+        "D",
+        "G",
+        "B",
+        "C"
+      ],
+      "correctIndex": 2,
+      "category": "Ochrany, sítě TN & jištění",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q58",
+      "originalNumber": 58,
+      "question": "Je možné pomocí klasické elektroinstalace uskutečnit světelné scény a základní řízení osvětlení?",
+      "options": [
+        "Ne",
+        "Ano"
+      ],
+      "correctIndex": 1,
+      "category": "KNX & Chytré instalace",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q59",
+      "originalNumber": 59,
+      "question": "Je možné provozovat datové přenosy po silovém vedení?",
+      "options": [
+        "Ne",
+        "Jen pokud se jedná o síť s kmitočtem 60 Hz",
+        "Ano",
+        "Ano, ale jen po krátkou dobu"
+      ],
+      "correctIndex": 2,
+      "category": "KNX & Chytré instalace",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q60",
+      "originalNumber": 60,
+      "question": "Je nutné použít v objektu všechny 3 stupně (T1, T2, T3) přepěťových ochran, abychom ochránili počítač před přepětím?",
+      "options": [
+        "Ano",
+        "Ne"
+      ],
+      "correctIndex": 0,
+      "category": "Bleskosvody & přepětí",
+      "note": "Na ústní zkoušce vyžadovány všechny 3 stupně (T1, T2, T3) pro ochranu elektroniky (PC, TV).",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q61",
+      "originalNumber": 61,
+      "question": "Je proudový chránič ochrana základní?",
+      "options": [
+        "Pravda",
+        "Nepravda"
+      ],
+      "correctIndex": 1,
+      "category": "Ochrany, sítě TN & jištění",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q62",
+      "originalNumber": 62,
+      "question": "Je systémová elektroinstalace ekonomicky výhodná?",
+      "options": [
+        "Ne",
+        "Ano, ale za určitých předpokladů",
+        "Ano"
+      ],
+      "correctIndex": 1,
+      "category": "KNX & Chytré instalace",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q63",
+      "originalNumber": 63,
+      "question": "K čemu je potřebná výběrová tabulka u systému KNX?",
+      "options": [
+        "rozdělování telegramů do jednotlivých oddílů",
+        "Pro výběr telegramů, které jsou určeny pouze pro senzory",
+        "Vypínání nepotřebných účastníků v systému",
+        "Pro výběr ovládacích funkcí"
+      ],
+      "correctIndex": 0,
+      "category": "KNX & Chytré instalace",
+      "note": "Opraveno oproti původnímu testu: výběrová (filtrační) tabulka v liniových a oblastních spojkách slouží k rozdělování telegramů do jednotlivých oddílů a linií.",
+      "fixed": true,
+      "archived": false
+    },
+    {
+      "id": "q65",
+      "originalNumber": 65,
+      "question": "Kolik senzorů a aktorů lze připojit na sběrnici na jeden řídicí modul inteligentního systému EGON?",
+      "options": [
+        "64",
+        "255",
+        "25"
+      ],
+      "correctIndex": 0,
+      "category": "KNX & Chytré instalace",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q66",
+      "originalNumber": 66,
+      "question": "Kolik svodů musí mít minimálně na domě?",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "3"
+      ],
+      "correctIndex": 0,
+      "category": "Bleskosvody & přepětí",
+      "note": "Minimálně 2 svody (1 hlavní a 1 doplňkový/obvodový).",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q67",
+      "originalNumber": 67,
+      "question": "Kolik žil sběrnice je potřeba pro provoz systémové elektroinstalace KNX/EIB?",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "correctIndex": 0,
+      "category": "KNX & Chytré instalace",
+      "note": "Stačí 2 žíly (kroucený pár – napájení i datové telegramy jdou po jedné dvoulince).",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q68",
+      "originalNumber": 68,
+      "question": "Kompaktní jističe obsahují následující typy spouští?",
+      "options": [
+        "Elektromagnetická, polovodičová",
+        "Zkratová a tepelná",
+        "Tepelná, bimetalová",
+        "Zkratová a elektromagnetická"
+      ],
+      "correctIndex": 1,
+      "category": "Ochrany, sítě TN & jištění",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q69",
+      "originalNumber": 69,
+      "question": "V koupelnách může být zásuvka umístěna od hrany umývacího prostoru vany min?",
+      "options": [
+        "70 cm",
+        "40 cm",
+        "50 cm",
+        "60 cm"
+      ],
+      "correctIndex": 3,
+      "category": "Vypínače & domovní rozvody",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q70",
+      "originalNumber": 70,
+      "question": "Která z následujících skupin vypínačů nelze použít na ovládání ze tří míst?",
+      "options": [
+        "sériový, sériový, křížový",
+        "střídavý, střídavý dvojitý, křížový",
+        "střídavý, střídavý, křížový"
+      ],
+      "correctIndex": 0,
+      "category": "Vypínače & domovní rozvody",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q71",
+      "originalNumber": 71,
+      "question": "Které zásuvkové obvody nemusí být připojeny přes proudový chránič?",
+      "options": [
+        "musí být všechny",
+        "Pouze zásuvky v uzavřených technických místnostech, kam má přístup pouze proškolený personál",
+        "Ty které jsou v dostatečné výšce nad zemi"
+      ],
+      "correctIndex": 1,
+      "category": "Ochrany, sítě TN & jištění",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q72",
+      "originalNumber": 72,
+      "question": "Který z uvedených systémů je nejvhodnější pro použití v domovní elektroinstalaci?",
+      "options": [
+        "BACnet",
+        "KNX",
+        "LonWorks",
+        "INELS",
+        "TAC"
+      ],
+      "correctIndex": 3,
+      "category": "KNX & Chytré instalace",
+      "note": "INELS je vhodný pro rodinné domy, byty, kanceláře, školy a menší budovy.",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q73",
+      "originalNumber": 73,
+      "question": "Lze jednofázový proudový chránič použít v síti TN-C?",
+      "options": [
+        "Ne, jednofázový proudový chránič nelze použít v síti TN-C.",
+        "Ano, jednofázový proudový chránič lze použít v síti TN-C, musí však být připojen vodičem o průřezu vyšším než 10 mm2",
+        "Ano, jednofázový proudový chránič lze použít v síti TN-C."
+      ],
+      "correctIndex": 0,
+      "category": "Ochrany, sítě TN & jištění",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q74",
+      "originalNumber": 74,
+      "question": "Lze použít křížový přepínač č. 7 pro ovládání osvětlení ze dvou míst?",
+      "options": [
+        "Ano",
+        "Pouze v kombinaci se střídavým přepínačem č. 6",
+        "Ne"
+      ],
+      "correctIndex": 2,
+      "category": "Vypínače & domovní rozvody",
+      "note": "Křížový přepínač č. 7 se používá pro ovládání ze 3 a více míst (vkládá se mezi dva přepínače č. 6).",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q75",
+      "originalNumber": 75,
+      "question": "Mezi výhody výbojových světelných zdrojů patří?",
+      "options": [
+        "Závislost světelného toku na teplotě okolního prostředí",
+        "Vysoká účinnost přeměny elektrické energie na tepelnou",
+        "Vysoká účinnost přeměny elektrické energie na světelnou"
+      ],
+      "correctIndex": 2,
+      "category": "Osvětlení & výpočty",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q76",
+      "originalNumber": 76,
+      "question": "Minimální doporučené rozmístění požárních hlásičů v obytné budově je?",
+      "options": [
+        "V místnosti kde se shromažďují lidé nejčastěji",
+        "V každé místnosti",
+        "V místnosti ložnice a dětský pokoj"
+      ],
+      "correctIndex": 2,
+      "category": "EPS, EZS & slaboproud",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q77",
+      "originalNumber": 77,
+      "question": "Musí být světelné obvody v rodinném domě chráněny proudovým chráničem?",
+      "options": [
+        "pouze světelné obvody v koupelnách",
+        "Ne",
+        "Ano"
+      ],
+      "correctIndex": 2,
+      "category": "Ochrany, sítě TN & jištění",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q78",
+      "originalNumber": 78,
+      "question": "Nejdůležitější údaj seznamu spotřebičů je?",
+      "options": [
+        "Název",
+        "Úroveň",
+        "Identifikační číslo",
+        "Rozváděč"
+      ],
+      "correctIndex": 2,
+      "category": "Dokumentace, legislativa & CAD",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q79",
+      "originalNumber": 79,
+      "question": "Nejdůležitějším požadavkem na silový elektrický obvod je...?",
+      "options": [
+        "Spolehlivost",
+        "Hospodárnost",
+        "Bezpečnost"
+      ],
+      "correctIndex": 2,
+      "category": "Ochrany, sítě TN & jištění",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q80",
+      "originalNumber": 80,
+      "question": "Ochrání samostatná přepěťová ochrana stupně T3(D) počítač, když bude umístěna hned u něj?",
+      "options": [
+        "Ne",
+        "pouze v případě že bude počítač vzdálen od rozvaděče max. 50m.",
+        "Ano"
+      ],
+      "correctIndex": 0,
+      "category": "Bleskosvody & přepětí",
+      "note": "Opraveno oproti původnímu testu: samostatná přepěťová ochrana T3 (D) bez předřazených stupňů T1 a T2 počítač neochrání (v souladu s otázkou č. 60).",
+      "fixed": true,
+      "archived": false
+    },
+    {
+      "id": "q81",
+      "originalNumber": 81,
+      "question": "Ochranný vodič nesmí být použit jako?",
+      "options": [
+        "Samostatný zpětný vodič",
+        "Zemnící vodič"
+      ],
+      "correctIndex": 0,
+      "category": "Ochrany, sítě TN & jištění",
+      "note": "Opraveno oproti původnímu testu: ochranný vodič PE nesmí vést pracovní ani zpětný proud.",
+      "fixed": true,
+      "archived": false
+    },
+    {
+      "id": "q82",
+      "originalNumber": 82,
+      "question": "Po datové sběrnici se přenášejí všechny ovládací signály v určité kódované formě. Tyto signály se nazývají?",
+      "options": [
+        "ovládací signály",
+        "řídicí signály",
+        "datové telegramy",
+        "komunikační signály"
+      ],
+      "correctIndex": 2,
+      "category": "KNX & Chytré instalace",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q83",
+      "originalNumber": 83,
+      "question": "Popište řazení vypínačů pro ovládání jednoho světelného obvodu ze tří míst?",
+      "options": [
+        "č.6, č.7, č.6",
+        "č.7, č.6, č.7",
+        "č.6, č.5, č.6"
+      ],
+      "correctIndex": 0,
+      "category": "Vypínače & domovní rozvody",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q84",
+      "originalNumber": 84,
+      "question": "Pro domovní instalaci lze použít pojistku značení?",
+      "options": [
+        "gTr",
+        "gF",
+        "gG",
+        "aM"
+      ],
+      "correctIndex": 2,
+      "category": "Ochrany, sítě TN & jištění",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q85",
+      "originalNumber": 85,
+      "question": "Pro kvalitativní vyhodnocení faktoru oslnění ve vnějších prostorách se v praxi počítá činitel?",
+      "options": [
+        "GER",
+        "UGE",
+        "UGR",
+        "UG"
+      ],
+      "correctIndex": 2,
+      "category": "Osvětlení & výpočty",
+      "note": "UGR = Unified Glare Rating (sjednocený činitel oslnění).",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q86",
+      "originalNumber": 86,
+      "question": "Pro ovládání osvětlení z více míst se v obvodu zapojí?",
+      "options": [
+        "Dva křížové přepínače č. 7 a libovolný počet střídavých přepínačů č. 6",
+        "Dva střídavé přepínače č. 6 a libovolný počet křížových přepínačů č. 7",
+        "Jeden sériový spínač, jeden střídavý přepínač a jeden křížový přepínač"
+      ],
+      "correctIndex": 1,
+      "category": "Vypínače & domovní rozvody",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q87",
+      "originalNumber": 87,
+      "question": "Pro stavební povolení jsou potřeba hodnoty minimálního osvětlení v místnostech?",
+      "options": [
+        "Pravda",
+        "Nepravda"
+      ],
+      "correctIndex": 1,
+      "category": "Dokumentace, legislativa & CAD",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q88",
+      "originalNumber": 88,
+      "question": "Program na rozpočet a kalkulaci?",
+      "options": [
+        "Verox (výrobce Astra Zlín)",
+        "Varex (výrobce Astra Zlín)"
+      ],
+      "correctIndex": 0,
+      "category": "Dokumentace, legislativa & CAD",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q89",
+      "originalNumber": 89,
+      "question": "Program OCEP je účinný nástroj pro podporu?",
+      "options": [
+        "Projektování rozváděčů",
+        "Rozpočtu a kalkulace projektu",
+        "Osvětlení komunikací",
+        "Projektování venkovního osvětlení"
+      ],
+      "correctIndex": 1,
+      "category": "Dokumentace, legislativa & CAD",
+      "note": "SELPO-OCEP – program pro rozpočty a kalkulace elektroinstalací.",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q90",
+      "originalNumber": 90,
+      "question": "Program pro programování a „oživení“ inteligentní elektroinstalace KNX se nazývá?",
+      "options": [
+        "Inels Designer",
+        "ETS",
+        "EES",
+        "Inels Manager"
+      ],
+      "correctIndex": 1,
+      "category": "KNX & Chytré instalace",
+      "note": "ETS = Engineering Tool Software.",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q91",
+      "originalNumber": 91,
+      "question": "Proudový chránič se v domovní elektroinstalaci používá?",
+      "options": [
+        "Není ho nutné instalovat do nových instalací na zásuvkové obvody",
+        "Na všechny zásuvkové vývody a světelné vývody v koupelnách",
+        "Pouze na zásuvkové a světelné vývody v koupelně a kuchyni"
+      ],
+      "correctIndex": 1,
+      "category": "Ochrany, sítě TN & jištění",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q92",
+      "originalNumber": 92,
+      "question": "Provedením elektrického rozvodu nesmí vznikat?",
+      "options": [
+        "Možnost dodávky elektrické energie",
+        "Nebezpečí pro okolí",
+        "Provozní spolehlivost v daném prostředí při určeném způsobu provozu a vlivu prostředí"
+      ],
+      "correctIndex": 1,
+      "category": "Ochrany, sítě TN & jištění",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q93",
+      "originalNumber": 93,
+      "question": "První písmeno v označení vnějšího vlivu značí...?",
+      "options": [
+        "Kategorii vnějšího vlivu.",
+        "Povahu vnějšího vlivu.",
+        "Třídu vnějšího vlivu."
+      ],
+      "correctIndex": 0,
+      "category": "Dokumentace, legislativa & CAD",
+      "note": "Př.: AA1 → 1. písmeno = kategorie vnějšího vlivu, 2. písmeno = povaha vlivu, číslice = třída vnějšího vlivu.",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q94",
+      "originalNumber": 94,
+      "question": "Při návrhu a výpočtu umělého osvětlení se používá?",
+      "options": [
+        "Toková metoda",
+        "Metoda jednoho bodu",
+        "Tokyho metoda"
+      ],
+      "correctIndex": 0,
+      "category": "Osvětlení & výpočty",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q95",
+      "originalNumber": 95,
+      "question": "Při programování systému Ego-n ručně lze?",
+      "options": [
+        "Nastavovat spínání a libovolné blokování a čas dle potřeby",
+        "Nastavovat spínání a pouze základní funkce bez blokování",
+        "Nastavit spínání a libovolné blokování spínacích členů ale čas nelze nastavit dle potřeby"
+      ],
+      "correctIndex": 1,
+      "category": "KNX & Chytré instalace",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q96",
+      "originalNumber": 96,
+      "question": "Při zapojení asynchronního motoru pomocí přepínače hvězda trojúhelník, se vzájemně přepínají stykače. Jak je zapojeno vinutí motoru při rozběhu?",
+      "options": [
+        "do trojúhelníka",
+        "do hvězdy",
+        "do lomené hvězdy"
+      ],
+      "correctIndex": 1,
+      "category": "Vypínače & domovní rozvody",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q97",
+      "originalNumber": 97,
+      "question": "Při zapojení do kruhu u sítě založené na kroucené dvoulince dojde?",
+      "options": [
+        "Ke zvýšení spolehlivosti přenosu dat.",
+        "Ke zvýšení rychlosti přenosu dat.",
+        "K prudké degradaci kvality přenosu na síti."
+      ],
+      "correctIndex": 2,
+      "category": "EPS, EZS & slaboproud",
+      "note": "Kroucení zlepšuje odolnost proti rušení, ale uzavřený kruh způsobuje odrazy signálu a prudkou degradaci přenosu.",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q98",
+      "originalNumber": 98,
+      "question": "Přístroj, který slouží k ovládání dvou světelných okruhů z jednoho místa, se nazývá?",
+      "options": [
+        "Skupinový přepínač",
+        "Dvoupólový vypínač",
+        "Sériový přepínač",
+        "Střídavý vypínač"
+      ],
+      "correctIndex": 2,
+      "category": "Vypínače & domovní rozvody",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q99",
+      "originalNumber": 99,
+      "question": "Rozvodné krabice a svorkovnice mají zůstat vždy?",
+      "options": [
+        "Schované pod omítkou",
+        "Vždy rozpojené",
+        "Přístupné"
+      ],
+      "correctIndex": 2,
+      "category": "Vypínače & domovní rozvody",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q100",
+      "originalNumber": 100,
+      "question": "Rozvody analogové televize?",
+      "options": [
+        "Provádí se pomocí koaxiálního kabelu a zásuvky se připojují bez odbočujícího členu",
+        "Provádí se pomocí koaxiálního kabelu a u každé zásuvky musí být odbočující člen",
+        "Rozvody se provádí pouze paprskovitě"
+      ],
+      "correctIndex": 1,
+      "category": "EPS, EZS & slaboproud",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q101",
+      "originalNumber": 101,
+      "question": "Rozvody LAN sítě se provádějí?",
+      "options": [
+        "Okruhově do 10 zásuvek",
+        "Paprskově",
+        "Paprskově ale mohu připojit více zásuvek na okruh (max. 10)"
+      ],
+      "correctIndex": 1,
+      "category": "EPS, EZS & slaboproud",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q102",
+      "originalNumber": 102,
+      "question": "Selektivita je?",
+      "options": [
+        "Koordinace nastavení charakteristik ochran jisticích přístrojů tak, aby porucha vzniklá v určitém místě rozvodu byla selektivně odepnuta pouze jisticím přístrojem nejvzdálenějším od místa poruchy, a to bez vybavení ostatních bližších jisticích prvků rozvodu, tedy při zachování funkčnosti zbylých částí rozvodu.",
+        "Selektivita je biotechnologická metoda šlechtění a chovu selat.",
+        "Koordinace nastavení charakteristik ochran jisticích přístrojů tak, aby porucha vzniklá v určitém místě rozvodu byla selektivně odepnuta pouze jisticím přístrojem bezprostředně nad místem poruchy, a to bez vybavení ostatních nadřazených jisticích prvků rozvodu, tedy při zachování funkčnosti zbylých částí rozvodu."
+      ],
+      "correctIndex": 2,
+      "category": "Ochrany, sítě TN & jištění",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q103",
+      "originalNumber": 103,
+      "question": "Skupinová adresa je?",
+      "options": [
+        "rozlišení centrálních funkcí",
+        "Identifikace skupiny senzorů v systému",
+        "rozlišení konkrétních funkcí",
+        "jednoznačná identifikace účastníka v systému"
+      ],
+      "correctIndex": 0,
+      "category": "KNX & Chytré instalace",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q104",
+      "originalNumber": 104,
+      "question": "Software pro návrh systémové instalace INELS se nazývá?",
+      "options": [
+        "Inels designer",
+        "Inels manager",
+        "NikoSoft",
+        "Inels software"
+      ],
+      "correctIndex": 0,
+      "category": "KNX & Chytré instalace",
+      "note": "Případně také iNELS CAD.",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q105",
+      "originalNumber": 105,
+      "question": "Software pro oživení složitějších instalací systému Ego-n se nazývá?",
+      "options": [
+        "Ego-n manager",
+        "Ego-n Asistent",
+        "ETS3",
+        "INELS manager"
+      ],
+      "correctIndex": 1,
+      "category": "KNX & Chytré instalace",
+      "note": "Archivovaná (zakomentovaná) otázka z původních podkladů.",
+      "fixed": false,
+      "archived": true
+    },
+    {
+      "id": "q106",
+      "originalNumber": 106,
+      "question": "Software pro programování a návrh systémové elektroinstalace KNX se nazývá?",
+      "options": [
+        "EST",
+        "KNX soft",
+        "software",
+        "ETS"
+      ],
+      "correctIndex": 3,
+      "category": "KNX & Chytré instalace",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q107",
+      "originalNumber": 107,
+      "question": "Souběh datového a silového vedení....?",
+      "options": [
+        "je možný, ale nedoporučuje se",
+        "je technicky nemožný",
+        "Je zakázaný"
+      ],
+      "correctIndex": 0,
+      "category": "EPS, EZS & slaboproud",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q108",
+      "originalNumber": 108,
+      "question": "Spínání nebo spojitou regulaci na výstupu v inteligentní elektroinstalaci zabezpečují?",
+      "options": [
+        "regulátory",
+        "spínače",
+        "vypínače",
+        "Aktory"
+      ],
+      "correctIndex": 3,
+      "category": "KNX & Chytré instalace",
+      "note": "Aktory = akční členy (relé, spínače, stmívače, spínací moduly).",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q109",
+      "originalNumber": 109,
+      "question": "Střídavý přepínač je přepínač s číslem řazení?",
+      "options": [
+        "5",
+        "4",
+        "7",
+        "6"
+      ],
+      "correctIndex": 3,
+      "category": "Vypínače & domovní rozvody",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q110",
+      "originalNumber": 110,
+      "question": "Svítidlo, kterého vyzářený světelný tok z 85% směřuje do dolního poloprostoru je svítidlo?",
+      "options": [
+        "Přímé",
+        "Smíšené",
+        "Převážně přímé",
+        "Nepřímé"
+      ],
+      "correctIndex": 0,
+      "category": "Osvětlení & výpočty",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q111",
+      "originalNumber": 111,
+      "question": "Systémová elektroinstalace je?",
+      "options": [
+        "Řízení ovládání osvětlení pomocí impulsních relé",
+        "Založena na principu vzájemné komunikace jednotlivých prvků (aktorů a senzorů) pomocí datové sběrnice, kterou jsou tyto propojeny.",
+        "Nezávislé propojení samostatných obvodů silovým vedením"
+      ],
+      "correctIndex": 1,
+      "category": "KNX & Chytré instalace",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q112",
+      "originalNumber": 112,
+      "question": "Systém Ego-n lze programovat?",
+      "options": [
+        "přes počítač i ručně",
+        "pouze přes počítač",
+        "ručně"
+      ],
+      "correctIndex": 0,
+      "category": "KNX & Chytré instalace",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q113",
+      "originalNumber": 113,
+      "question": "Systém ElProCAD je graficko-programový nástroj pro grafický editor?",
+      "options": [
+        "BricsCAD, AutoCAD, ProfiCAD",
+        "BricsCAD, AutoCAD, ArchiCAD, ProfiCAD",
+        "BricsCAD, AutoCAD",
+        "BricsCAD, AutoCAD, ArchiCAD"
+      ],
+      "correctIndex": 2,
+      "category": "Dokumentace, legislativa & CAD",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q114",
+      "originalNumber": 114,
+      "question": "Systém INELS lze programovat?",
+      "options": [
+        "přes počítač i ručně",
+        "ručně",
+        "pouze přes počítač"
+      ],
+      "correctIndex": 0,
+      "category": "KNX & Chytré instalace",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q115",
+      "originalNumber": 115,
+      "question": "Tablo obsluhy EZS se umisťuje?",
+      "options": [
+        "Do místnosti ve které spíme",
+        "Do vstupní haly",
+        "Vždy před hlavní dveře z venku"
+      ],
+      "correctIndex": 1,
+      "category": "EPS, EZS & slaboproud",
+      "note": "Tablo obsluhy EZS se umisťuje do vstupní haly nebo na chodbu u vstupu.",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q116",
+      "originalNumber": 116,
+      "question": "Topologie sběrnicových systémů se člení na?",
+      "options": [
+        "oddíly a linie",
+        "senzory, aktory a sběrnice",
+        "snímače, spínače a datové rozvody"
+      ],
+      "correctIndex": 0,
+      "category": "KNX & Chytré instalace",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q117",
+      "originalNumber": 117,
+      "question": "Technická zpráva by měla obsahovat?",
+      "options": [
+        "Specifikace projektu, základní technické údaje, vnější vlivy, ochrana před úrazem elektrickým proudem, ochrana před atmosférickým a pulsním přepětím, napojení na zdroj elektrické energie, měření odběru, vnitřní silnoproudé rozvody, hromosvody, vnitřní slaboproudé rozvody, obsluha a bezpečnost práce, závěr.",
+        "Základní technické údaje, vnější vlivy, ochrana před úrazem elektrickým proudem, ochrana před atmosférickým a pulsním přepětím, napojení na zdroj elektrické energie, měření odběru, vnitřní silnoproudé rozvody, závěr.",
+        "Co uzná projektant za důležité"
+      ],
+      "correctIndex": 0,
+      "category": "Dokumentace, legislativa & CAD",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q118",
+      "originalNumber": 118,
+      "question": "Tlačítka a snímače fyzikálních veličin se v terminologii inteligentní elektroinstalace nazývají jedním slovem?",
+      "options": [
+        "aktory",
+        "snímače",
+        "senzory",
+        "tlačítka"
+      ],
+      "correctIndex": 2,
+      "category": "KNX & Chytré instalace",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q119",
+      "originalNumber": 119,
+      "question": "U systémů EIB/KNX je použit přístup na sběrnici typu?",
+      "options": [
+        "HDLC",
+        "polling",
+        "CSMA/CD",
+        "CSMA/CA"
+      ],
+      "correctIndex": 3,
+      "category": "KNX & Chytré instalace",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q120",
+      "originalNumber": 120,
+      "question": "Ukládat vodiče v instalacích obytných budov je možné?",
+      "options": [
+        "Pouze do instalačních zón",
+        "Nejkratší možnou cestou",
+        "Kamkoliv zná montér za vhodné"
+      ],
+      "correctIndex": 0,
+      "category": "Vypínače & domovní rozvody",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q121",
+      "originalNumber": 121,
+      "question": "Umožňuje jistící prvek komunikaci se sběrnicí u inteligentní elektroinstalace?",
+      "options": [
+        "Ne, ani u jednoho systému",
+        "Ano, u všech inteligentních systémů",
+        "Ano, pouze u KNX"
+      ],
+      "correctIndex": 0,
+      "category": "KNX & Chytré instalace",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q122",
+      "originalNumber": 122,
+      "question": "Ústředna EPS musí signalizovat svůj základní stav?",
+      "options": [
+        "Provoz, Porucha, Požár",
+        "Pouze požár",
+        "Porucha, požár"
+      ],
+      "correctIndex": 0,
+      "category": "EPS, EZS & slaboproud",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q123",
+      "originalNumber": 123,
+      "question": "V topologii systému KNX může jednu linii tvořit maximálně?",
+      "options": [
+        "64 účastníků",
+        "128 účastníků",
+        "256 účastníků",
+        "32 účastníků"
+      ],
+      "correctIndex": 0,
+      "category": "KNX & Chytré instalace",
+      "note": "1 linie v systému KNX = maximálně 64 účastníků (přístrojů).",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q124",
+      "originalNumber": 124,
+      "question": "Ve které síti nesmí být použitý proudový chránič?",
+      "options": [
+        "TT",
+        "IT",
+        "TN-S",
+        "TN-C"
+      ],
+      "correctIndex": 3,
+      "category": "Ochrany, sítě TN & jištění",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q125",
+      "originalNumber": 125,
+      "question": "Ve vstupním prostoru do rodinného domu, kde je správně instalovaný systém EZS bude?",
+      "options": [
+        "Tablo obsluhy, magnetický kontakt na dveře, optický požární senzor",
+        "Tablo obsluhy, pohybové čidlo, magnetický kontakt na dveře",
+        "Tablo obsluhy, ústředna EZS, pohybové čidlo, magnetický kontakt na dveře"
+      ],
+      "correctIndex": 1,
+      "category": "EPS, EZS & slaboproud",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q126",
+      "originalNumber": 126,
+      "question": "Veličina, která charakterizuje tzv. účinnost světelných zdrojů se nazývá?",
+      "options": [
+        "Chromatičnost",
+        "Účinnost světelných zdrojů",
+        "Světelná účinnost",
+        "Měrný výkon"
+      ],
+      "correctIndex": 3,
+      "category": "Osvětlení & výpočty",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q127",
+      "originalNumber": 127,
+      "question": "Vnější vlivy jsou označeny....?",
+      "options": [
+        "Dvěma písmeny a číslicí",
+        "Písmenem a dvěma číslicemi",
+        "Číslicí a písmenem"
+      ],
+      "correctIndex": 0,
+      "category": "Dokumentace, legislativa & CAD",
+      "note": "Př.: AA1 → 1. písmeno = kategorie vnějšího vlivu, 2. písmeno = povaha vlivu, číslice = třída vnějšího vlivu.",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q128",
+      "originalNumber": 128,
+      "question": "Vnější vlivy se určují?",
+      "options": [
+        "Určují se ve všech prostorech, ve kterých je umístěno nebo používáno elektrické zařízení",
+        "Určují se ve všech prostorech, ve kterých je umístěno nebo používáno elektrické zařízení nebo v nichž z jakéhokoliv hlediska musí být řešena ochrana před nebezpečnými účinky statické elektřiny nebo před statickými výboji.",
+        "Určují se ve všech prostorech."
+      ],
+      "correctIndex": 1,
+      "category": "Dokumentace, legislativa & CAD",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q129",
+      "originalNumber": 129,
+      "question": "Vyhotovení dokumentace probíhá následně?",
+      "options": [
+        "Územní řízení, stavební povolení, zadávací dokumentace, dokumentace skutečného stavu, realizační dokumentace.",
+        "Na rozložení dokumentací se projektant domluví s investorem.",
+        "Stavební povolení a realizační dokumentace."
+      ],
+      "correctIndex": 0,
+      "category": "Dokumentace, legislativa & CAD",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q130",
+      "originalNumber": 130,
+      "question": "Vypínač sloužící pro ovládání dvou obvodů z jednoho místa?",
+      "options": [
+        "Sériový přepínač",
+        "Křížový přepínač",
+        "Skupinový přepínač",
+        "Dvoupólový přepínač",
+        "Střídavý přepínač"
+      ],
+      "correctIndex": 0,
+      "category": "Vypínače & domovní rozvody",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q131",
+      "originalNumber": 131,
+      "question": "Vypočtěte rezistanci R vodiče o průřezu S=4 mm^2, o délce l=40,7 m a rezistivitě 0,0178 ohm*mm^2*m^-1?",
+      "options": [
+        "0.181",
+        "0.213",
+        "0.132"
+      ],
+      "correctIndex": 0,
+      "category": "Osvětlení & výpočty",
+      "note": "Vzorec: R = ρ · l / S = 0,0178 · 40,7 / 4 ≈ 0,181 Ω.",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q132",
+      "originalNumber": 132,
+      "question": "Vypočtěte rezistanci R vodiče o průřezu S=4 mm^2, o délce l=25.2 m a rezistivitě 0,0178 ohm*mm^2*m^-1?",
+      "options": [
+        "0.112",
+        "0.234",
+        "0.345"
+      ],
+      "correctIndex": 0,
+      "category": "Osvětlení & výpočty",
+      "note": "Vzorec: R = ρ · l / S = 0,0178 · 25,2 / 4 ≈ 0,112 Ω.",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q133",
+      "originalNumber": 133,
+      "question": "Vypočtěte rezistanci R vodiče o průřezu S=4 mm^2, o délce l=16.0 m a rezistivitě 0,0178 ohm*mm^2*m^-1?",
+      "options": [
+        "0.0712",
+        "0.1437",
+        "0.0563"
+      ],
+      "correctIndex": 0,
+      "category": "Osvětlení & výpočty",
+      "note": "Vzorec: R = ρ · l / S = 0,0178 · 16,0 / 4 = 0,0712 Ω.",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q134",
+      "originalNumber": 134,
+      "question": "Vypočtěte úbytek napětí na jednofázovém vedení, které má impedanci 0,2 ohmů a napájí spotřebič o výkonu 0,6 kW. Napětí soustavy 230/400V?",
+      "options": [
+        "0.521 V",
+        "0.128 V",
+        "0.425 V"
+      ],
+      "correctIndex": 0,
+      "category": "Osvětlení & výpočty",
+      "note": "Vzorec (1f): ΔU = Z · I = Z · P / U = 0,2 · 600 / 230 ≈ 0,521 V.",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q135",
+      "originalNumber": 135,
+      "question": "Vypočtěte úbytek napětí na jednofázovém vedení, které má impedanci 0,2 ohmů a napájí spotřebič o výkonu 1,7 kW. Napětí soustavy 230/400V?",
+      "options": [
+        "1.478 V",
+        "2.513 V",
+        "0.854 V"
+      ],
+      "correctIndex": 0,
+      "category": "Osvětlení & výpočty",
+      "note": "Vzorec (1f): ΔU = Z · I = Z · P / U = 0,2 · 1700 / 230 ≈ 1,478 V.",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q136",
+      "originalNumber": 136,
+      "question": "Vypočtěte úbytek napětí ve V v 3f soustavě 230/400 V na vodiči s impedancí 0,2 ohmů, který napájí motor o výkonu P=1.1kW a cosfi = 0.8?",
+      "options": [
+        "1.196 V",
+        "2.351 V",
+        "0.688 V"
+      ],
+      "correctIndex": 2,
+      "category": "Osvětlení & výpočty",
+      "note": "Pozor na 3f soustavu! Vzorec: ΔU = Z · P / (U · cos φ) = 0,2 · 1100 / (400 · 0,8) = 0,688 V.",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q137",
+      "originalNumber": 137,
+      "question": "Vypočtěte úbytek napětí ve V v 3f soustavě 230/400 V na vodiči s impedancí 0,2 ohmů, který napájí motor o výkonu P = 2.0 kW a cosfi = 0.8?",
+      "options": [
+        "1.25 V",
+        "1.55 V",
+        "0.85 V"
+      ],
+      "correctIndex": 0,
+      "category": "Osvětlení & výpočty",
+      "note": "Pozor na 3f soustavu! Vzorec: ΔU = Z · P / (U · cos φ) = 0,2 · 2000 / (400 · 0,8) = 1,25 V.",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q138",
+      "originalNumber": 138,
+      "question": "Výkaz výměr je?",
+      "options": [
+        "Seznam použitých komponent a jejich cena",
+        "Seznam použitých komponent v projektu a jejich množství.",
+        "Výsledný rozpočet projektu",
+        "Dokument obsahující údaje o rozměrech a vyměřené zastavěné ploše objektu."
+      ],
+      "correctIndex": 1,
+      "category": "Dokumentace, legislativa & CAD",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q139",
+      "originalNumber": 139,
+      "question": "Zapojení stanic do kruhu, co se stane, když připojím další stanici?",
+      "options": [
+        "Nic. Připojení další stanice je bez dalších nákladů na počítačové rozvody",
+        "Bouchne to!"
+      ],
+      "correctIndex": 0,
+      "category": "EPS, EZS & slaboproud",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q140",
+      "originalNumber": 140,
+      "question": "Základní dělení počítačových sítí je?",
+      "options": [
+        "Sběrnicová, hvězdicová, kruhová",
+        "Sběrnicová a hvězdicová",
+        "Sběrnicová, hvězdicová, kruhová, čtvercová"
+      ],
+      "correctIndex": 0,
+      "category": "EPS, EZS & slaboproud",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q141",
+      "originalNumber": 141,
+      "question": "Zvětším-li odběr (proud zátěže) na konci vedení dvakrát, tak ztráty mi vzrostou?",
+      "options": [
+        "4x",
+        "0,5x",
+        "1x",
+        "2x"
+      ],
+      "correctIndex": 0,
+      "category": "Osvětlení & výpočty",
+      "note": "Opraveno oproti původnímu testu: ztrátový výkon roste s druhou mocninou proudu (Pz = R · I²), při dvojnásobném proudu tedy ztráty vzrostou 4×.",
+      "fixed": true,
+      "archived": false
+    },
+    {
+      "id": "q143",
+      "originalNumber": 143,
+      "question": "Jaké řazení spínače je na obrázku(kolečko, 3 nožky), z nabízených možností?",
+      "options": [
+        "Řazení č. 7",
+        "Řazení č. 6",
+        "Řazení č. 6+6",
+        "Řazení č. 5+1",
+        "Řazení č. 4",
+        "Řazení č. 6+1",
+        "Řazení č. 2/A"
+      ],
+      "correctIndex": 5,
+      "category": "Vypínače & domovní rozvody",
+      "note": "Archivovaná (zakomentovaná) otázka z původních podkladů (původní poznámka: proč ne 5A).",
+      "fixed": false,
+      "archived": true
+    },
+    {
+      "id": "q144",
+      "originalNumber": 144,
+      "question": "Atmosférické přepětí lze charakterizovat jak z nabízených možností?",
+      "options": [
+        "Dočasné a podélné přepětí",
+        "Přechodné a příčné přepětí",
+        "Dočasné a příčné přepětí",
+        "Přechodné a podélné přepětí"
+      ],
+      "correctIndex": 3,
+      "category": "Bleskosvody & přepětí",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q148",
+      "originalNumber": 148,
+      "question": "Vlnová délka na kterou má lidské oko největší citlivost je?",
+      "options": [
+        "450nm",
+        "155nm",
+        "555nm"
+      ],
+      "correctIndex": 2,
+      "category": "Osvětlení & výpočty",
+      "note": "555 nm odpovídá žlutozelené barvě – maximum citlivosti lidského oka za denního vidění.",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q149",
+      "originalNumber": 149,
+      "question": "Která definice vystihuje slovo selektivita?",
+      "options": [
+        "Selektivnost mezi přístroji téhož obvodu má iniciovat ten ochranný prvek, který je nejblíže k poruše a zajistit tedy požadovanou posloupnost působení tak aby došlo k minimalizaci ztrát.",
+        "Selektivnost mezi přístroji téhož obvodu má iniciovat ten ochranný prvek, který je nejdále od poruchy a zajistit tedy požadovanou posloupnost působení tak, aby došlo k minimalizaci ztrát.",
+        "Selektivnost mezi přístroji téhož obvodu má iniciovat všechny ochranné prvky.",
+        "Selektivnost mezi prvky téhož obvodu nemá iniciovat žádný ochranný prvek."
+      ],
+      "correctIndex": 0,
+      "category": "Ochrany, sítě TN & jištění",
+      "note": "Ochranný prvek bezprostředně nad místem poruchy (nejblíže k poruše).",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q150",
+      "originalNumber": 150,
+      "question": "Jaké je označení spínače na obrázku(kolečko a na 1 nožce 3 čáry)?",
+      "options": [
+        "střídavý přepínač dvojitý",
+        "trojpólový vypínač",
+        "jednopólový vypínač",
+        "střídavý přepínač",
+        "skupinový přepínač",
+        "sériový přepínač střídavý",
+        "křížový přepínač",
+        "sériový přepínač",
+        "dvoupólový vypínač"
+      ],
+      "correctIndex": 1,
+      "category": "Vypínače & domovní rozvody",
+      "note": "",
+      "fixed": false,
+      "archived": false,
+      "diagram": "switch-3"
+    },
+    {
+      "id": "q151",
+      "originalNumber": 151,
+      "question": "Vypočtěte výkon jednofázového spotřebiče. Proud, který teče spotřebičem má velikost 6,9 A a účiník je 0,58. Napětí soustavy 230/400 V?",
+      "options": [
+        "920 W",
+        "1120 W",
+        "834 W"
+      ],
+      "correctIndex": 0,
+      "category": "Osvětlení & výpočty",
+      "note": "Vzorec: P = U · I · cos φ = 230 · 6,9 · 0,58 ≈ 920 W.",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q152",
+      "originalNumber": 152,
+      "question": "Jaká hodnota jmenovitého proudu jističe se používá pro připojení jednofázového zásuvkového obvodu?",
+      "options": [
+        "20 A",
+        "16 A",
+        "10 A"
+      ],
+      "correctIndex": 1,
+      "category": "Ochrany, sítě TN & jištění",
+      "note": "Standardní jištění 1f zásuvkového obvodu (Cu 2,5 mm²) je 16 A.",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q154",
+      "originalNumber": 154,
+      "question": "Klíč od KTPO má?",
+      "options": [
+        "Policie české republiky.",
+        "Ostraha objektu.",
+        "Hasičská záchranná služba."
+      ],
+      "correctIndex": 2,
+      "category": "EPS, EZS & slaboproud",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q155",
+      "originalNumber": 155,
+      "question": "Co je to proudový chránič s nadproudovou ochranou?",
+      "options": [
+        "kombinovaný přístroj proudového chrániče a obloukové ochrany",
+        "kombinovaný přístroj proudového chrániče a jističe",
+        "kombinovaný přístroj proudového chrániče a přepěťové ochrany 3. stupně"
+      ],
+      "correctIndex": 1,
+      "category": "Ochrany, sítě TN & jištění",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q156",
+      "originalNumber": 156,
+      "question": "Co znamená označení strukturované kabeláže U/FTP?",
+      "options": [
+        "použití folie na stínění pláště",
+        "Použití folie na stínění párů",
+        "stínění pláště opletením"
+      ],
+      "correctIndex": 1,
+      "category": "EPS, EZS & slaboproud",
+      "note": "U/FTP: U = nestíněný plášť (Unshielded), FTP = jednotlivé páry stíněné fólií (Foiled Twisted Pair).",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q157",
+      "originalNumber": 157,
+      "question": "Vodiče PE a PEN?",
+      "options": [
+        "se jistí pouze ve starých rozvodech, kde není rozlišen od fázového vodiče",
+        "se mohou jistit pouze v síti TT",
+        "se nesmějí jistit",
+        "se mohou jistit pouze v případech stanovených normou",
+        "se mohou jistit pouze tehdy, slouží-li zároveň jako střední"
+      ],
+      "correctIndex": 2,
+      "category": "Ochrany, sítě TN & jištění",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q158",
+      "originalNumber": 158,
+      "question": "Jaká je předepsaná maximální doba vypnutí z hlediska správné funkce ochrany před úrazem elektrickým proudem pro zařízení držená v ruce?",
+      "options": [
+        "0,2s",
+        "0,4s",
+        "5s",
+        "0,8s"
+      ],
+      "correctIndex": 1,
+      "category": "Ochrany, sítě TN & jištění",
+      "note": "Opraveno oproti původnímu testu: správná odpověď zůstává 0,4 s; z poznámky byla odstraněna matoucí zmínka o 5 s (pro ruční spotřebiče v síti 230 V platí maximální doba vypnutí 0,4 s).",
+      "fixed": true,
+      "archived": false
+    },
+    {
+      "id": "q159",
+      "originalNumber": 159,
+      "question": "Mohou se pevné spotřebiče umisťovat do umývacího prostoru v koupelně?",
+      "options": [
+        "Ano, pokud je výrobce určen do daného umývacího prostoru a má certifikát daný výrobcem",
+        "Ne",
+        "Ano, pokud se jedná o bojler nebo ohřívač vody a nemá žádný certifikát"
+      ],
+      "correctIndex": 0,
+      "category": "Vypínače & domovní rozvody",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q161",
+      "originalNumber": 161,
+      "question": "Kolik zásuvek je možné instalovat na jeden jednofázový obvod?",
+      "options": [
+        "8ks",
+        "počet je omezen pouze jisticím prvkem",
+        "10ks"
+      ],
+      "correctIndex": 2,
+      "category": "Vypínače & domovní rozvody",
+      "note": "Na jeden jednofázový zásuvkový obvod (16 A) se zapojuje max. 10 zásuvek (dvojzásuvka se počítá jako 1).",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q162",
+      "originalNumber": 162,
+      "question": "Opravy a údržba stávajících zařízení již dokončené stavby podléhají sazbě DPH?",
+      "options": [
+        "21%",
+        "15%",
+        "10%",
+        "20%"
+      ],
+      "correctIndex": 0,
+      "category": "Dokumentace, legislativa & CAD",
+      "note": "Opraveno oproti původnímu testu: ověřeno z ústní zkoušky – opravy a údržba stávajících zařízení po kolaudaci podléhají základní sazbě DPH 21 %.",
+      "fixed": true,
+      "archived": false
+    },
+    {
+      "id": "q163",
+      "originalNumber": 163,
+      "question": "Jaké je jmenovité napětí rozvodné sítě NN v ČR?",
+      "options": [
+        "230/400 V",
+        "120/210 V",
+        "220/380 V"
+      ],
+      "correctIndex": 0,
+      "category": "Ochrany, sítě TN & jištění",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q164",
+      "originalNumber": 164,
+      "question": "Vodič PEN je součástí sítě?",
+      "options": [
+        "TN-C",
+        "TN-S",
+        "TT"
+      ],
+      "correctIndex": 0,
+      "category": "Ochrany, sítě TN & jištění",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q165",
+      "originalNumber": 165,
+      "question": "U obvodů SELV?",
+      "options": [
+        "živé části mohou být spojené se zemí nebo jinými živými částmi",
+        "živé části musí být uzemněné",
+        "živé části nesmějí být spojené se zemí nebo jinými živými částmi"
+      ],
+      "correctIndex": 2,
+      "category": "Ochrany, sítě TN & jištění",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q167",
+      "originalNumber": 167,
+      "question": "Projektovou dokumentaci pro stavební dokumentaci může vypracovávat?",
+      "options": [
+        "Autorizovaný technik",
+        "Samostatný projektant (vyhl. 50, S10)",
+        "Autorizovaný inženýr",
+        "Samozvaný projektant"
+      ],
+      "correctIndex": 2,
+      "category": "Dokumentace, legislativa & CAD",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q168",
+      "originalNumber": 168,
+      "question": "Výpočet rezistance R?",
+      "options": [
+        "=ρ*l/S",
+        "=ρ*S/l",
+        "=S/(ρ*l)"
+      ],
+      "correctIndex": 0,
+      "category": "Osvětlení & výpočty",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q169",
+      "originalNumber": 169,
+      "question": "Mají rozvodové krabice a svorkovnice zůstat vždy přístupné?",
+      "options": [
+        "Ano",
+        "Ne"
+      ],
+      "correctIndex": 0,
+      "category": "Vypínače & domovní rozvody",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q170",
+      "originalNumber": 170,
+      "question": "Světlo, svítidlo - do dolního poloprostoru přímé nad 80 %, převážně přímé 60–80 %, smíšené 40–60 %, převážně nepřímé 20–40 %, nepřímé do 20 %?",
+      "options": [
+        "Pravda",
+        "Nepravda"
+      ],
+      "correctIndex": 0,
+      "category": "Osvětlení & výpočty",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q171",
+      "originalNumber": 171,
+      "question": "Střídavý přepínač je označen číslem řazení?",
+      "options": [
+        "4",
+        "6",
+        "5",
+        "3",
+        "7"
+      ],
+      "correctIndex": 1,
+      "category": "Vypínače & domovní rozvody",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q172",
+      "originalNumber": 172,
+      "question": "LPS I – poloměr 20m, oko 5x5m; 2 – 30m, 10x10m; 3 – 45m, 15x15m; 4 – 60m, 20x20m?",
+      "options": [
+        "Pravda",
+        "Nepravda"
+      ],
+      "correctIndex": 0,
+      "category": "Bleskosvody & přepětí",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q173",
+      "originalNumber": 173,
+      "question": "Co je OPPO?",
+      "options": [
+        "obslužný panel požární ochrany",
+        "obloukový poplašný panel ochrany"
+      ],
+      "correctIndex": 0,
+      "category": "EPS, EZS & slaboproud",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q174",
+      "originalNumber": 174,
+      "question": "Co je modul ELS?",
+      "options": [
+        "Přehledová schémata sdělovacích zařízení",
+        "Svorková schémata rozvaděčů měření a regulace - řídicích systémů",
+        "Situační (dispoziční) schéma slaboproudu",
+        "Návrh bleskosvodů",
+        "Legendy a tabulky výkresové dokumentace"
+      ],
+      "correctIndex": 0,
+      "category": "Dokumentace, legislativa & CAD",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q175",
+      "originalNumber": 175,
+      "question": "Co je modul ELE?",
+      "options": [
+        "Situační (dispoziční) schéma slaboproudu",
+        "Přehledová schémata sdělovacích zařízení",
+        "Svorková schémata rozvaděčů měření a regulace - řídicích systémů",
+        "Návrh bleskosvodů",
+        "Legendy a tabulky výkresové dokumentace"
+      ],
+      "correctIndex": 0,
+      "category": "Dokumentace, legislativa & CAD",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q176",
+      "originalNumber": 176,
+      "question": "Co je modul ELO?",
+      "options": [
+        "Návrh bleskosvodů",
+        "Legendy a tabulky výkresové dokumentace",
+        "Situační (dispoziční) schéma slaboproudu",
+        "Přehledová schémata sdělovacích zařízení",
+        "Svorková schémata rozvaděčů měření a regulace - řídicích systémů"
+      ],
+      "correctIndex": 0,
+      "category": "Dokumentace, legislativa & CAD",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q177",
+      "originalNumber": 177,
+      "question": "Co je modul ELT?",
+      "options": [
+        "Návrh bleskosvodů",
+        "Legendy a tabulky výkresové dokumentace",
+        "Situační (dispoziční) schéma slaboproudu",
+        "Přehledová schémata sdělovacích zařízení",
+        "Svorková schémata rozvaděčů měření a regulace - řídicích systémů"
+      ],
+      "correctIndex": 1,
+      "category": "Dokumentace, legislativa & CAD",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q178",
+      "originalNumber": 178,
+      "question": "Co je síť TN-C?",
+      "options": [
+        "Síť TN, ve které vodič PEN plní současně funkci středního (pracovního) a ochranného vodiče.",
+        "Síť TN, ve které jsou ochranný vodič PE a střední pracovní vodič N vedeny samostatně (odděleně)"
+      ],
+      "correctIndex": 0,
+      "category": "Ochrany, sítě TN & jištění",
+      "note": "Síť TN má jeden bod (zpravidla uzel zdroje) bezprostředně uzemněn a neživé části zařízení jsou spojeny s tímto bodem.",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q179",
+      "originalNumber": 179,
+      "question": "Co je síť TN-S?",
+      "options": [
+        "Síť TN, ve které vodič PEN plní současně funkci středního (pracovního) a ochranného vodiče.",
+        "Síť TN, ve které jsou ochranný vodič PE a střední pracovní vodič N vedeny samostatně (odděleně)"
+      ],
+      "correctIndex": 1,
+      "category": "Ochrany, sítě TN & jištění",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q178_2",
+      "originalNumber": 178,
+      "question": "Co je síť TN-C-S?",
+      "options": [
+        "Síť TN, ve které vodič PEN plní současně funkci středního (pracovního) a ochranného vodiče.",
+        "Síť TN, ve které jsou ochranný vodič PE a střední pracovní vodič N vedeny samostatně (odděleně)",
+        "Síť TN, jejíž první část je provedena jako síť TN-C a druhá část od bodu rozdělení jako síť TN-S.",
+        "Síť TN, jejíž první část je provedena jako síť TN-S a druhá část od bodu rozdělení jako síť TN-C."
+      ],
+      "correctIndex": 2,
+      "category": "Ochrany, sítě TN & jištění",
+      "note": "Tip ke zkoušce: nauč se nakreslit schémata všech sítí (TN-C, TN-S, TN-C-S) – viz sekce Vypínače & Sítě.",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q179_2",
+      "originalNumber": 179,
+      "question": "Jaký typický proud má blesk?",
+      "options": [
+        "100kA",
+        "150kA",
+        "200kA",
+        "250kA",
+        "500kA",
+        "1MA"
+      ],
+      "correctIndex": 2,
+      "category": "Bleskosvody & přepětí",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q180",
+      "originalNumber": 180,
+      "question": "Jaký typ je Svodič bleskových proudů?",
+      "options": [
+        "SPD typ 1(B)",
+        "SPD typ 2(C)",
+        "SPD typ 3(D)"
+      ],
+      "correctIndex": 0,
+      "category": "Bleskosvody & přepětí",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q181",
+      "originalNumber": 181,
+      "question": "Jaký typ je Svodič přepětí?",
+      "options": [
+        "SPD typ 1(B)",
+        "SPD typ 2(C)",
+        "SPD typ 3(D)"
+      ],
+      "correctIndex": 1,
+      "category": "Bleskosvody & přepětí",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q182",
+      "originalNumber": 182,
+      "question": "Jaký typ je Přepěťové ochrany?",
+      "options": [
+        "SPD typ 1(B)",
+        "SPD typ 2(C)",
+        "SPD typ 3(D)"
+      ],
+      "correctIndex": 2,
+      "category": "Bleskosvody & přepětí",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q_lemp",
+      "originalNumber": null,
+      "question": "Co je LEMP?",
+      "options": [
+        "Úder blesku (atmosférické přepětí)",
+        "Spínací/průmyslová přepětí",
+        "Elektrostatický výboj",
+        "Jaderný elektromagnetický puls"
+      ],
+      "correctIndex": 0,
+      "category": "Bleskosvody & přepětí",
+      "note": "Zdroje LEMP: přímý úder blesku, úder do rozvodů nn/vn/vvn nebo telekomunikačního vedení, nepřímý úder (blízký/vzdálený), výboj mezi mraky.",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q_semp",
+      "originalNumber": null,
+      "question": "Co je SEMP?",
+      "options": [
+        "Úder blesku (atmosférické přepětí)",
+        "Spínací/průmyslová přepětí",
+        "Elektrostatický výboj",
+        "Jaderný elektromagnetický puls"
+      ],
+      "correctIndex": 1,
+      "category": "Bleskosvody & přepětí",
+      "note": "Zdroje SEMP: spínací přepětí v sítích nn, vn a vvn, přepětí vzniklé vzájemným působením mezi systémy.",
+      "fixed": false,
+      "archived": false
+    },
+    {
+      "id": "q_cat6",
+      "originalNumber": null,
+      "question": "Jakou rychlost má UTP nebo FTP u Cat6 a vyšší?",
+      "options": [
+        "500Mb/s",
+        "1Gb/s",
+        "10Gb/s",
+        "1TB/s",
+        "1YB/s",
+        "1ZB/s"
+      ],
+      "correctIndex": 2,
+      "category": "EPS, EZS & slaboproud",
+      "note": "",
+      "fixed": false,
+      "archived": false
+    }
+  ]
+}
