@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="cs" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>PSD Test – Elektroinstalace</title>
+  <meta name="description" content="Rychlá aplikace pro učení a zkoušení k předmětu PSD (elektroinstalace, KNX, sítě TN, bleskosvody, vypínače ČSN).">
+  <meta name="theme-color" content="#0d1117" id="meta-theme-color">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="PSD Test">
+
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
+  <link rel="apple-touch-icon" href="./icons/icon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/styles.css">
+
+  <script>
+    (function () {
+      try {
+        var raw = localStorage.getItem('psd_test_settings_v1');
+        if (raw) {
+          var s = JSON.parse(raw);
+          if (s && (s.theme === 'light' || s.theme === 'dark')) {
+            document.documentElement.setAttribute('data-theme', s.theme);
+            var meta = document.getElementById('meta-theme-color');
+            if (meta) meta.setAttribute('content', s.theme === 'light' ? '#f5f6f8' : '#0d1117');
+          }
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a href="#dashboard" class="brand" data-nav="dashboard" aria-label="PSD Test – úvod">
+          <img src="./icons/icon.svg" alt="" class="brand-icon" width="30" height="30">
+          <span class="brand-text">
+            <span class="brand-title">PSD Test</span>
+            <span class="brand-sub">Elektroinstalace</span>
+          </span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Hlavní navigace">
+          <button type="button" class="nav-pill" data-nav="dashboard">Přehled</button>
+          <button type="button" class="nav-pill" data-nav="practice">Procvičování</button>
+          <button type="button" class="nav-pill" data-nav="exam">Zkouška</button>
+          <button type="button" class="nav-pill" data-nav="browser">Tahák</button>
+          <button type="button" class="nav-pill" data-nav="schematics">Vypínače &amp; Sítě</button>
+        </nav>
+
+        <div class="topbar-actions">
+          <button type="button" class="icon-btn" id="btn-theme-toggle" title="Přepnout tmavý / světlý režim" aria-label="Přepnout barevný režim">
+            <svg class="icon-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+          <button type="button" class="icon-btn" id="btn-settings" title="Nastavení a záloha dat" aria-label="Nastavení">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="3"></circle>
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="app-main" class="main-container" tabindex="-1">
+      <div class="loading-state">
+        <div class="spinner" aria-hidden="true"></div>
+        <p>Načítám otázky PSD…</p>
+      </div>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Mobilní navigace">
+      <button type="button" class="bottom-nav-item" data-nav="dashboard">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="3" width="7" height="9" rx="1.5"></rect>
+          <rect x="14" y="3" width="7" height="5" rx="1.5"></rect>
+          <rect x="14" y="12" width="7" height="9" rx="1.5"></rect>
+          <rect x="3" y="16" width="7" height="5" rx="1.5"></rect>
+        </svg>
+        <span>Přehled</span>
+      </button>
+      <button type="button" class="bottom-nav-item" data-nav="practice">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+        </svg>
+        <span>Trénink</span>
+      </button>
+      <button type="button" class="bottom-nav-item" data-nav="exam">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="13" r="8"></circle>
+          <path d="M12 9v4l2.5 1.5"></path>
+          <path d="M9 2h6"></path>
+        </svg>
+        <span>Zkouška</span>
+      </button>
+      <button type="button" class="bottom-nav-item" data-nav="browser">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="m20 20-3.5-3.5"></path>
+        </svg>
+        <span>Tahák</span>
+      </button>
+      <button type="button" class="bottom-nav-item" data-nav="schematics">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="7" cy="17" r="3"></circle>
+          <path d="m9.2 14.8 7.8-7.8 2.5 2.5"></path>
+        </svg>
+        <span>Značky</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Settings & Data Modal -->
+  <div class="modal-backdrop" id="settings-modal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="settings-modal-title">
+      <div class="modal-header">
+        <h2 id="settings-modal-title">Nastavení &amp; Správa dat</h2>
+        <button type="button" class="icon-btn" id="btn-close-settings" aria-label="Zavřít nastavení">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <section class="settings-group">
+          <h3>Zobrazení a otázky</h3>
+
+          <label class="toggle-row">
+            <span>
+              <strong>Tmavý režim</strong>
+              <small>Výchozí tmavé rozhraní s vysokým kontrastem</small>
+            </span>
+            <input type="checkbox" id="setting-dark-mode" class="switch-input">
+          </label>
+
+          <label class="toggle-row">
+            <span>
+              <strong>Zobrazit archivované otázky</strong>
+              <small>Zahrnout zakomentované otázky #105 a #143 z původních podkladů</small>
+            </span>
+            <input type="checkbox" id="setting-show-archived" class="switch-input">
+          </label>
+
+          <label class="toggle-row">
+            <span>
+              <strong>Míchat pořadí otázek</strong>
+              <small>Náhodné pořadí při spuštění tréninku</small>
+            </span>
+            <input type="checkbox" id="setting-shuffle-questions" class="switch-input">
+          </label>
+
+          <label class="toggle-row">
+            <span>
+              <strong>Míchat možnosti odpovědí</strong>
+              <small>Zabraňuje učení podle pozice odpovědi</small>
+            </span>
+            <input type="checkbox" id="setting-shuffle-options" class="switch-input">
+          </label>
+        </section>
+
+        <section class="settings-group">
+          <h3>Přenos a záloha progresu</h3>
+          <p class="settings-hint">Uložený postup lze kdykoli exportovat do JSON souboru a načíst na jiném zařízení (PC ↔ mobil).</p>
+          <div class="settings-actions">
+            <button type="button" class="btn btn-secondary" id="btn-export-progress">Exportovat JSON</button>
+            <label class="btn btn-secondary file-btn">
+              Importovat JSON
+              <input type="file" id="input-import-progress" accept="application/json,.json" hidden>
+            </label>
+          </div>
+        </section>
+
+        <section class="settings-group settings-danger">
+          <h3>Reset statistik</h3>
+          <p class="settings-hint">Smaže všechny zaznamenané odpovědi, série i uložené záložky v tomto prohlížeči.</p>
+          <button type="button" class="btn btn-danger" id="btn-reset-progress">Smazat veškerý pokrok</button>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
